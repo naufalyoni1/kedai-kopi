@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Kedai Kopi – Jatuh Cinta pada Kopi</title>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<symbol id="cup" viewBox="0 0 200 200">
+<ellipse cx="100" cy="108" rx="92" ry="88" fill="#f4ece6"/>
+<circle cx="100" cy="100" r="86" fill="#fff" stroke="#e3d6cc" stroke-width="2"/>
+<circle cx="100" cy="100" r="62" fill="#e9dcd2"/>
+<circle cx="100" cy="100" r="54" fill="var(--coffee)"/>
+<circle cx="100" cy="100" r="42" fill="#c9966c" opacity=".9"/>
+<path d="M100 130c-22-14-30-26-30-36 0-9 7-15 15-15 6 0 12 4 15 9 3-5 9-9 15-9 8 0 15 6 15 15 0 10-8 22-30 36z" fill="#f6e8da"/>
+<path d="M100 118c-10-8-14-14-14-19" stroke="#c9966c" stroke-width="3" fill="none" stroke-linecap="round"/>
+<path d="M186 96h10a10 10 0 0 1 0 20h-12" fill="none" stroke="#e3d6cc" stroke-width="6"/>
+</symbol>
+</svg>
+
+<header>
+<div class="wrap"><nav>
+<a class="logo" href="#home">☕ Kedai Kopi</a>
+<div class="links" id="links">
+<a href="#menu">Menu</a><a href="#about">Tentang</a><a href="#review">Ulasan</a><a href="#kontak">Kontak</a>
+</div>
+<div class="tools">
+<button class="icon-btn" id="theme" aria-label="Ganti tema">🌓</button>
+<button class="icon-btn" id="cartBtn" aria-label="Keranjang">🛒<span class="badge" id="count">0</span></button>
+<button class="icon-btn" id="burger" aria-label="Menu">☰</button>
+</div>
+</nav></div>
+</header>
+
+<main id="viewHome">
+<div class="hero" id="home"><div class="wrap">
+<div>
+<span class="tag">Kedai Kopi Mobile</span>
+<h1>Jatuh Cinta pada Kopi dalam <span>Kenikmatan Sejati!</span></h1>
+<p>Nikmati secangkir kopi pilihan dari biji terbaik, diseduh segar setiap hari. Pesan sekarang dan rasakan kehangatannya.</p>
+<a class="btn" href="#menu">Pesan Sekarang</a>
+</div>
+<div class="stage"><svg viewBox="0 0 220 200"><use href="#cup"/></svg><div class="promo">Beli satu gratis satu</div></div>
+</div></div>
+
+<section id="menu"><div class="wrap">
+<h2 class="title">Menu Kami</h2>
+<p class="sub">Pilih kopi favoritmu.</p>
+<div class="chips" id="chips"></div>
+<div class="grid" id="grid"></div>
+</div></section>
+
+<section class="about" id="about"><div class="wrap">
+<div class="box reveal"><svg viewBox="0 0 220 200" style="--coffee:#4a2a18"><use href="#cup"/></svg></div>
+<div class="reveal">
+<h2 class="title">Tentang Kami</h2>
+<p class="sub" style="margin-bottom:0">Kedai Kopi berdiri dengan satu tujuan: menghadirkan kopi berkualitas dengan suasana hangat. Setiap cangkir diracik oleh barista berpengalaman dari biji kopi lokal pilihan.</p>
+<div class="stats"><div><b>25+</b>Varian kopi</div><div><b>10rb+</b>Pelanggan</div><div><b>4,8</b>Penilaian</div></div>
+</div></div></section>
+
+<section id="review"><div class="wrap">
+<h2 class="title">Kata Pelanggan</h2>
+<p class="sub">Cerita dari mereka yang sudah mampir.</p>
+<div class="reviews">
+<div class="rev reveal">⭐⭐⭐⭐⭐<p>Cappuccino terbaik di kota ini. Busanya lembut dan tidak terlalu pahit.</p><b>Rina</b></div>
+<div class="rev reveal">⭐⭐⭐⭐⭐<p>Tempatnya nyaman, cocok buat mengerjakan tugas kuliah sambil ngopi.</p><b>Dimas</b></div>
+<div class="rev reveal">⭐⭐⭐⭐<p>Latte-nya enak dan pelayanannya cepat. Pasti balik lagi!</p><b>Sari</b></div>
+</div></div></section>
+
+<section id="kontak"><div class="wrap">
+<h2 class="title">Hubungi Kami</h2>
+<p class="sub">Kirim pesan atau reservasi tempat.</p>
+<form id="form">
+<input id="nama" placeholder="Nama" required>
+<input id="email" type="email" placeholder="Email" required>
+<textarea id="pesan" rows="4" placeholder="Pesan" required></textarea>
+<button class="btn" type="submit">Kirim Pesan</button>
+<p id="note" style="color:var(--pri)"></p>
+</form>
+</div></section>
+</main>
+
+<main id="viewProfil" hidden><section><div class="wrap">
+<h2 class="title">Profil Saya</h2>
+<p class="sub">Kelola data diri dan lihat riwayat pesananmu.</p>
+<div class="two">
+<div class="pcard center"><div class="av" id="pAvatar"></div><h3 id="pNama"></h3><p class="sub" id="pEmail" style="margin:0"></p></div>
+<div class="pcard"><h3 style="margin-bottom:14px">Ubah Data Diri</h3>
+<form id="pForm" style="max-width:none">
+<input id="pnama" placeholder="Nama lengkap" required>
+<input id="pemail" type="email" placeholder="Email" required>
+<input id="ptelp" placeholder="Nomor telepon">
+<input id="palamat" placeholder="Alamat">
+<button class="btn" type="submit">Simpan Perubahan</button>
+<p id="pnote" style="color:var(--pri)"></p>
+</form></div>
+</div>
+<h3 style="margin:32px 0 14px">Riwayat Pesanan</h3>
+<div class="pcard" id="pOrders"></div>
+</div></section></main>
+
+<main id="viewAdmin" hidden>
+<section id="aLogin"><div class="wrap"><div class="pcard login">
+<h2 class="title">Login Admin</h2>
+<p class="sub">Masuk untuk membuka dashboard admin.</p>
+<form id="lForm" style="max-width:none">
+<input id="luser" placeholder="Username" required>
+<input id="lpass" type="password" placeholder="Kata sandi" required>
+<button class="btn" type="submit">Masuk</button>
+<p id="lnote" style="color:#c0392b"></p>
+</form>
+<small style="color:var(--muted)">Akun demo: admin / admin123</small>
+</div></div></section>
+
+<section id="aDash" hidden><div class="wrap dash">
+<aside class="side">
+<button data-tab="ringkasan" class="on">📊 Ringkasan</button>
+<button data-tab="pesanan">🧾 Pesanan</button>
+<button data-tab="menu">☕ Kelola Menu</button>
+<button id="logout">🚪 Keluar</button>
+</aside>
+<div>
+<div data-pane="ringkasan">
+<h2 class="title">Dashboard Admin</h2>
+<p class="sub">Ringkasan aktivitas Kedai Kopi.</p>
+<div class="stats4" id="aStats"></div>
+<h3 style="margin:26px 0 8px">Menu Terlaris</h3>
+<div class="pcard" id="aTop"></div>
+</div>
+<div data-pane="pesanan" hidden>
+<h2 class="title">Pesanan Masuk</h2>
+<p class="sub">Ubah status pesanan pelanggan.</p>
+<div class="pcard scroll"><table id="aOrders"></table></div>
+</div>
+<div data-pane="menu" hidden>
+<h2 class="title">Kelola Menu</h2>
+<p class="sub">Tambah, ubah harga, atau hapus menu.</p>
+<div class="pcard">
+<form id="mForm" style="max-width:none;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));align-items:center">
+<input id="mnama" placeholder="Nama menu" required>
+<select id="mkat"></select>
+<input id="mharga" type="number" min="1000" step="500" placeholder="Harga (Rp)" required>
+<input id="mdesk" placeholder="Deskripsi singkat" required>
+<button class="btn" type="submit">Tambah Menu</button>
+</form></div>
+<div class="pcard scroll" style="margin-top:16px"><table id="aMenu"></table></div>
+</div>
+</div>
+</div></section>
+</main>
+
+
+<footer>© 2026 Kedai Kopi · Dibuat untuk proyek UAS</footer>
+
+<aside id="drawer" aria-label="Menu navigasi">
+<div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:14px"><h2 style="font-size:1.2rem">Menu</h2><button class="icon-btn" id="dClose" aria-label="Tutup">✕</button></div>
+<nav class="dl">
+<a href="#home">🏠 Beranda</a><a href="#menu">☕ Menu</a><a href="#about">ℹ️ Tentang</a><a href="#review">⭐ Ulasan</a><a href="#kontak">✉️ Kontak</a>
+<a href="#profil">👤 Profil</a><a href="#admin">📊 Dashboard Admin</a>
+</nav>
+</aside>
+
+<aside id="panel" aria-label="Keranjang">
+<div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:14px"><h2 style="font-size:1.2rem">Keranjang</h2><button class="icon-btn" id="close" aria-label="Tutup">✕</button></div>
+<div id="items"></div>
+<div class="tot"><span>Total</span><span id="total">Rp0</span></div>
+<button class="btn" id="checkout">Bayar Sekarang</button>
+</aside>
+
+<script src="script.js"></script>
+</body>
+</html>
